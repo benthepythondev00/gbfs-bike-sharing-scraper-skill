@@ -1,0 +1,33 @@
+# GBFS Bike Sharing Scraper Agent Skill
+
+> Portable SKILL.md skill for searching the MobilityData GBFS bike-share systems registry and returning structured rows with system ID, country code, name, location, operator URL and auto-discovery GBFS feed URL through the GBFS Bike Sharing Scraper Apify Actor.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/gbfs-bike-sharing-scraper-skill --skill gbfs-bike-sharing-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/gbfs-bike-sharing-scraper-skill/main/skills/gbfs-bike-sharing-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/gbfs-bike-sharing-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/gbfs-bike-sharing-scraper
+
+## What it does
+
+- Inputs: `query` (substring over all CSV columns, default `""`), `countryCode` (two-letter code, Console prefill `US`, omit for all countries), `maxResults` (1-1000, default 3)
+- Returns one JSON row per system: `system_id`, `country_code`, `name`, `location`, `system_url`, `gbfs_url`, `source`, `scraped_at`
+- Source: MobilityData GBFS systems registry `systems.csv` (1,291 rows across 48 country codes on 2026-12-17)
+- Registry rows are metadata, not live stations or availability; open `gbfs_url` for live GBFS feeds
+- Duplicate System IDs on 2026-12-17: `seville`, `citiz_la_rochelle`
+- Local filters in the bundled CLI: `--name`, `--location`, `--system-id`
+- A zero-match run fails and pushes no sentinel row
+- Bundled CLI: `skills/gbfs-bike-sharing-scraper/scripts/query_gbfs.py` (standard library only, dry run supported)
+- Pricing: $0.0015 per returned system plus $0.00005 Actor Start on the Apify Free plan at 512 MB ($0.00135 Bronze, $0.001275 Silver, $0.0012 Gold); cap each run with `maxTotalChargeUsd`
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/gbfs-bike-sharing-scraper-skill/main/skills/gbfs-bike-sharing-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/gbfs-bike-sharing-scraper-skill/main/skills/gbfs-bike-sharing-scraper/references/output-fields.md
+- GBFS registry notes: https://raw.githubusercontent.com/benthepythondev00/gbfs-bike-sharing-scraper-skill/main/skills/gbfs-bike-sharing-scraper/references/gbfs-registry.md
+- Repository: https://github.com/benthepythondev00/gbfs-bike-sharing-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev

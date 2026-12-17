@@ -1,0 +1,32 @@
+[
+  {
+    "system_id": "bcycle_aventura",
+    "country_code": "US",
+    "name": "Aventura BCycle",
+    "location": "Aventura, FL",
+    "system_url": "https://aventura.bcycle.com",
+    "gbfs_url": "https://gbfs.bcycle.com/bcycle_aventura/gbfs.json",
+    "source": "MobilityData GBFS systems registry",
+    "scraped_at": "2026-11-24T19:32:46.124328+00:00"
+  },
+  {
+    "system_id": "bcycle_bentonville",
+    "country_code": "US",
+    "name": "Bentonville BCycle",
+    "location": "Bentonville, AR",
+    "system_url": "https://bentonville.bcycle.com",
+    "gbfs_url": "https://gbfs.bcycle.com/bcycle_bentonville/gbfs.json",
+    "source": "MobilityData GBFS systems registry",
+    "scraped_at": "2026-11-24T19:32:46.124351+00:00"
+  },
+  {
+    "system_id": "bike_chattanooga",
+    "country_code": "US",
+    "name": "Bike Chattanooga",
+    "location": "Chattanooga, TN",
+    "system_url": "https://www.bikechattanooga.com/",
+    "gbfs_url": "https://chattanooga.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json",
+    "source": "MobilityData GBFS systems registry",
+    "scraped_at": "2026-11-24T19:32:46.124357+00:00"
+  }
+]

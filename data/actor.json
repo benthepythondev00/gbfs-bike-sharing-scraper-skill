@@ -1,0 +1,32 @@
+{
+  "actor": "benthepythondev/gbfs-bike-sharing-scraper",
+  "actor_id": "kihkgm9IKKGmEF7Ej",
+  "name": "gbfs-bike-sharing-scraper",
+  "title": "GBFS Bike Sharing Scraper - System Directory",
+  "description": "Search the GBFS systems registry and export system ID, country, name, location, operator URL and auto-discovery feed URL.",
+  "categories": [
+    "TRAVEL",
+    "BUSINESS",
+    "AUTOMATION"
+  ],
+  "store_url": "https://apify.com/benthepythondev/gbfs-bike-sharing-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/gbfs-bike-sharing-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/gbfs-bike-sharing-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.0015,
+      "title": "result"
+    }
+  ],
+  "stats": {
+    "total_runs": 137,
+    "total_users": 2
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~gbfs-bike-sharing-scraper"
+}
